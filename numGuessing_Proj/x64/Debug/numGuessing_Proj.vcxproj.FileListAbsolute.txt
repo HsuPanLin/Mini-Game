@@ -1,0 +1,3 @@
+A:\C++ Exercises\numGuessing_Proj\numGuessing_Proj\x64\Debug\numGuessing_Proj.vcxproj.AssemblyReference.cache
+A:\C++ Exercises\numGuessing_Proj\numGuessing_Proj\x64\Debug\numGuessingProj.MainForm.resources
+A:\C++ Exercises\numGuessing_Proj\numGuessing_Proj\x64\Debug\numGuessing_Proj.vcxproj.GenerateResource.cache

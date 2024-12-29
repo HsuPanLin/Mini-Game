@@ -1,0 +1,66 @@
+  numGuessingProj.ChooseForm.resources - Embedded, ContainedInManifestFile, 
+  numGuessingProj.LoginForm.resources - Embedded, ContainedInManifestFile, 
+  numGuessingProj.MainForm.resources - Embedded, ContainedInManifestFile, 
+  numGuessingProj.Register.resources - Embedded, ContainedInManifestFile, 
+  numGuessingProj.RockForm.resources - Embedded, ContainedInManifestFile, 
+  numGuessingProj.TicTacToe.resources - Embedded, ContainedInManifestFile, 
+ImageRuntimeVersion: v4.0.30319
+Assembly numGuessing_Proj, Version=0.0.*, Culture=Invariant Language (Invariant Country): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly MySql.Data, Version=8.2.0.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d: 
+	hash=None, flags=None
+Assembly System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a: 
+	hash=None, flags=None
+Assembly System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Assembly System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Class numGuessing_Proj.ChooseForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class numGuessing_Proj.DBConnection: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+    Void .ctor(System.String, System.String, System.String, System.String): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Interfaces:
+    System.IDisposable
+  Methods:
+    OpenConnection(): PrivateScope, Public, HideBySig
+    CloseConnection(): PrivateScope, Public, HideBySig
+    CheckCredentials(String, String): PrivateScope, Public, HideBySig
+    RegisterUser(String, String): PrivateScope, Public, HideBySig
+    UpdateRPSScore(String, Int32): PrivateScope, Public, HideBySig
+    GetRPSScore(String): PrivateScope, Public, HideBySig
+    UpdateNUMScore(String, Int32): PrivateScope, Public, HideBySig
+    GetNUMScore(String): PrivateScope, Public, HideBySig
+    CheckUsernameExists(String): PrivateScope, Public, HideBySig
+    Dispose(): PrivateScope, Public, Final, Virtual, HideBySig
+Class Users: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  Properties:
+    System.String Username 'get set' : 
+    Users Instance 'get ' : 
+  Methods:
+    get_Instance(): PrivateScope, Public, Static, HideBySig, SpecialName
+    get_Username(): PrivateScope, Public, HideBySig, SpecialName
+    set_Username(String): PrivateScope, Public, HideBySig, SpecialName
+Class numGuessing_Proj.MainForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class numGuessing_Proj.Register: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class numGuessing_Proj.LoginForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+  Fields:
+    System.String loggedInUsername : Public, Static
+Class numGuessing_Proj.RockForm: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
+Class numGuessing_Proj.TicTacToe: AutoLayout, AnsiClass, Class, Public, BeforeFieldInit
+  :System.Windows.Forms.Form
+    Void .ctor(): PrivateScope, Public, HideBySig, SpecialName, RTSpecialName
